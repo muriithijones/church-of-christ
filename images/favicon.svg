@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Church of Christ Thika">
+  <rect width="64" height="64" rx="14" fill="#1E3A2B"/>
+  <!-- cross -->
+  <g fill="#F7F3EA">
+    <rect x="28.5" y="12" width="7" height="30" rx="1.5"/>
+    <rect x="20" y="22" width="24" height="7" rx="1.5"/>
+  </g>
+  <!-- waterline (baptism motif) -->
+  <path d="M8 47c5 0 5 4 10 4s5-4 10-4 5 4 10 4 5-4 10-4 5 4 8 4" fill="none" stroke="#2F7D8A" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M8 54c5 0 5 4 10 4s5-4 10-4 5 4 10 4 5-4 10-4 5 4 8 4" fill="none" stroke="#5E7444" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+</svg>
